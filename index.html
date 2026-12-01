@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Ainul Yaqin — Portofolio Agroteknologi & Riset Pertanian</title>
+  <meta name="description" content="Portofolio profesional Mohammad Ainul Yaqin, Sarjana Pertanian (Agroteknologi) Universitas Jember. Berpengalaman dalam riset agroekosistem, identifikasi artropoda, hidroponik NFT, permakultur, dan pertanian berkelanjutan." />
+  <meta property="og:title" content="Mohammad Ainul Yaqin — Portofolio Agroteknologi" />
+  <meta property="og:description" content="Sarjana Pertanian Universitas Jember (IPK 3,84/4,00) — Riset Artropoda, Pengelolaan Tanaman, Hidroponik NFT & Pertanian Berkelanjutan." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces / Outfit for crisp organic editorial feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Main Outer Sage Canvas Frame (matching reference aesthetic) -->
+  <div class="page-frame">
+    <div class="portfolio-shell">
+
+      <!-- TOP NAVIGATION -->
+      <header class="site-header" id="siteHeader">
+        <nav class="navbar" aria-label="Navigasi utama">
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span class="brand-text">Ainul<span class="brand-accent">Yaqin</span></span>
+          </a>
+
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang</a></li>
+            <li><a href="#proyek" class="nav-link">Proyek & Riset</a></li>
+            <li><a href="#pengalaman" class="nav-link">Pengalaman</a></li>
+            <li><a href="#galeri" class="nav-link">Galeri</a></li>
+            <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button type="button" class="icon-btn" id="openSearchFocus" aria-label="Cari di portofolio" title="Cari portofolio">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-primary btn-nav" id="openCvModalBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              <span>Lihat CV</span>
+            </button>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="hero-media">
+          <img
+            src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(2).jpeg"
+            alt="Lahan percobaan budidaya cabai dan tanaman refugia dengan latar langit cerah"
+            class="hero-bg-img"
+          />
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-left">
+            <div class="hero-pill reveal-up">
+              <span class="pill-dot"></span>
+              <span>Sarjana Pertanian • Agroteknologi UNEJ</span>
+            </div>
+
+            <h1 class="hero-title reveal-up delay-1">
+              Mohammad<br />
+              Ainul Yaqin
+            </h1>
+
+            <p class="hero-subtitle reveal-up delay-2">
+              Lulusan Agroteknologi Universitas Jember (IPK <strong>3,84/4,00</strong>) dengan keahlian pada
+              penelitian pertanian, identifikasi artropoda, pengendalian hama terpadu, serta perancangan sistem pertanian berkelanjutan.
+            </p>
+
+            <div class="hero-cta-row reveal-up delay-3">
+              <a href="#proyek" class="btn btn-hero-outline">
+                <span>Jelajahi Karya</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#kontak" class="btn btn-hero-solid">
+                <span>Hubungi Saya</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Floating Profile Glass Card -->
+          <div class="hero-profile-card reveal-up delay-2">
+            <div class="hero-portrait-wrap">
+              <img
+                src="foto%20background.png"
+                alt="Foto formal Mohammad Ainul Yaqin"
+              />
+              <span class="status-chip">Siap Bekerja</span>
+            </div>
+            <div class="hero-card-meta">
+              <div class="meta-row">
+                <span class="meta-label">Lokasi</span>
+                <span class="meta-val">Jember, Jawa Timur</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">IPK Akademik</span>
+                <span class="meta-val highlight">3,84 / 4,00</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Fokus Utama</span>
+                <span class="meta-val">Agronomi, PHT &amp; Data</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIGNATURE FLOATING SEARCH / FILTER PILL BAR (from referensi.jpg) -->
+        <div class="search-pill-wrapper reveal-up delay-3">
+          <div class="search-pill-outer">
+            <form class="search-pill-inner" id="portfolioSearchForm">
+              <div class="search-segment select-segment">
+                <label for="searchCategory" class="sr-only">Kategori Portofolio</label>
+                <svg class="seg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+                </svg>
+                <select id="searchCategory" aria-label="Pilih kategori portofolio">
+                  <option value="all">Semua Kategori</option>
+                  <option value="proyek">Proyek &amp; Riset</option>
+                  <option value="pengalaman">Pengalaman Kerja</option>
+                  <option value="keahlian">Keahlian &amp; Software</option>
+                  <option value="sertifikat">Sertifikat &amp; HKI</option>
+                </select>
+              </div>
+
+              <div class="seg-divider" aria-hidden="true"></div>
+
+              <div class="search-segment input-segment">
+                <label for="searchKeyword" class="sr-only">Kata kunci</label>
+                <input
+                  type="text"
+                  id="searchKeyword"
+                  placeholder="Cari: hidroponik, artropoda, permakultur, SPSS, cabai..."
+                  autocomplete="off"
+                />
+                <div class="quick-badges" aria-hidden="true">
+                  <span title="Asisten Laboratorium &amp; Peneliti">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </span>
+                  <span title="Cari topik">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  </span>
+                  <span class="badge-count" title="Total item terdokumentasi">13+</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-search-submit">Temukan</button>
+            </form>
+          </div>
+          <div class="search-feedback" id="searchFeedback" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- SECTION: TENTANG SAYA (2-column asymmetrical layout matching referensi.jpg) -->
+      <section class="section about-section" id="tentang">
+        <div class="container">
+          <div class="about-grid">
+            <!-- Left Visual Frame with Overlapping Badges -->
+            <div class="about-visual reveal-left">
+              <div class="about-photo-frame">
+                <img
+                  src="research/photo_6073442141960082730_y.jpg"
+                  alt="Mohammad Ainul Yaqin melakukan pengamatan mikroskopis di laboratorium"
+                  class="about-main-img"
+                />
+
+                <!-- Top-left floating green circular badge -->
+                <div class="floating-badge-top">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                  </svg>
+                  <span class="badge-big">3,84</span>
+                  <span class="badge-sub">IPK UNEJ</span>
+                </div>
+
+                <!-- Bottom-right floating round photo badge -->
+                <div class="floating-badge-bottom">
+                  <img
+                    src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(4).jpeg"
+                    alt="Identifikasi mikroskopis artropoda"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Copy & Metrics -->
+            <div class="about-copy reveal-right">
+              <span class="section-eyebrow">Profil Profesional</span>
+              <h2 class="section-title">Menghubungkan Sains Agronomi &amp; Praktik Berkelanjutan</h2>
+              <p class="about-desc">
+                Saya adalah <strong>Sarjana Pertanian</strong> dari Program Studi Agroteknologi, Universitas Jember
+                (Agu 2022 – Agu 2026) dengan IPK <strong>3,84/4,00</strong>. Pengalaman saya mencakup peran sebagai
+                <em>Asisten Peneliti</em>, <em>Asisten Praktikum Laboratorium</em> bagi lebih dari 130 mahasiswa, hingga
+                <em>Magang Agronomi</em> di CV. Dana Indo Agri.
+              </p>
+              <p class="about-desc">
+                Saya memiliki ketertarikan mendalam pada pengelolaan budi daya tanaman, pengendalian hama terpadu (PHT),
+                ekologi artropoda, perancangan ruang hijau perkotaan, serta pengolahan dan visualisasi data percobaan
+                menggunakan Excel, IBM SPSS Statistics, dan OriginPro.
+              </p>
+
+              <!-- Key Stats Row -->
+              <div class="stats-grid">
+                <div class="stat-card">
+                  <span class="stat-num" data-target="3.84" data-decimals="2">3,84</span>
+                  <span class="stat-label">IPK / 4,00</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" data-target="130" data-suffix="+">130+</span>
+                  <span class="stat-label">Mahasiswa Dibimbing</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" data-target="304.8" data-decimals="1" data-suffix=" m²">304,8 m²</span>
+                  <span class="stat-label">Kebun Atap Nanduro</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" data-target="6" data-suffix="">6</span>
+                  <span class="stat-label">Sertifikat &amp; HKI</span>
+                </div>
+              </div>
+
+              <div class="about-actions">
+                <a href="https://wa.me/6285939403048" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span>Diskusi Peluang Kerja</span>
+                </a>
+                <a href="https://www.linkedin.com/in/mhmdainul" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                  <span>LinkedIn Profile</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PROYEK LAPANGAN & PENELITIAN (Pale-sage band with 3-column featured cards matching referensi.jpg) -->
+      <section class="section projects-section sage-band" id="proyek">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <span class="section-eyebrow">Rekam Jejak Karya</span>
+            <h2 class="section-title">Proyek Lapangan &amp; Penelitian Unggulan</h2>
+            <p class="section-subtitle">
+              Inisiatif hidroponik, desain permakultur, penghijauan atap gedung, hingga riset komunitas artropoda pada budi daya cabai.
+            </p>
+          </div>
+
+          <!-- Interactive Filter Tabs -->
+          <div class="filter-tabs reveal-up" role="tablist" aria-label="Filter proyek dan penelitian">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">Semua (4)</button>
+            <button type="button" class="filter-tab" data-filter="urban" role="tab" aria-selected="false">Hidroponik &amp; Urban Farming</button>
+            <button type="button" class="filter-tab" data-filter="permakultur" role="tab" aria-selected="false">Permakultur</button>
+            <button type="button" class="filter-tab" data-filter="riset" role="tab" aria-selected="false">Penelitian Lapangan</button>
+          </div>
+
+          <!-- Featured Cards Grid (3 columns on desktop matching referensi.jpg, smoothly expanding for 4th or filtered) -->
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Project 1: Refugia Cabai -->
+            <article class="project-card searchable-item reveal-up" data-category="proyek" data-group="riset" data-keywords="refugia cabai artropoda herbivor detritivor predator parasitoid penelitian unej">
+              <div class="project-thumb">
+                <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(2).jpeg" alt="Penelitian tanaman refugia pada budidaya cabai" loading="lazy" />
+                <span class="project-badge">Okt 2025 – Feb 2026</span>
+              </div>
+              <div class="project-body">
+                <span class="project-org">Universitas Jember • Riset</span>
+                <h3 class="project-title">Tanaman Refugia pada Budi Daya Cabai</h3>
+                <p class="project-excerpt">
+                  Mengamati komunitas artropoda (herbivor, detritivor, predator, dan parasitoid) melalui pengamatan lapangan,
+                  identifikasi mikroskopis, perancangan percobaan, dan analisis data.
+                </p>
+                <div class="project-tags">
+                  <span>Identifikasi Artropoda</span>
+                  <span>PHT</span>
+                  <span>Analisis Data</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-card open-project-btn" data-project="refugia">
+                  Lihat Detail &amp; Foto
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2: Kebun Mini Atap Gedung -->
+            <article class="project-card searchable-item reveal-up delay-1" data-category="proyek" data-group="urban" data-keywords="kebun mini atap gedung rooftop nanduro bank indonesia urban farming 304.8">
+              <div class="project-thumb">
+                <img src="project/WhatsApp%20Image%202026-11-28%20at%2010.09.37%20(2).jpeg" alt="Pengembangan kebun mini atap gedung Bank Indonesia oleh tim Nanduro" loading="lazy" />
+                <span class="project-badge">Jul 2025 – Des 2025</span>
+              </div>
+              <div class="project-body">
+                <span class="project-org">Nanduro • Bank Indonesia</span>
+                <h3 class="project-title">Kebun Mini Atap Gedung (~304,8 m²)</h3>
+                <p class="project-excerpt">
+                  Merancang tata letak kebun atap Bank Indonesia, penataan area tanam raised bed, fasilitas kebun,
+                  dan ruang terbuka hijau perkotaan yang produktif dan berkelanjutan.
+                </p>
+                <div class="project-tags">
+                  <span>Urban Farming</span>
+                  <span>Tata Letak 304,8 m²</span>
+                  <span>Raised Bed</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-card open-project-btn" data-project="nanduro">
+                  Lihat Detail &amp; Foto
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3: Permakultur Promahadesa -->
+            <article class="project-card searchable-item reveal-up delay-2" data-category="proyek" data-group="permakultur" data-keywords="permakultur promahadesa universitas jember lahan percontohan agroekosistem hak cipta">
+              <div class="project-thumb">
+                <img src="project/WhatsApp%20Image%202026-12-01%20at%2011.49.06%20(1).jpeg" alt="Pengembangan desain lahan percontohan permakultur Promahadesa" loading="lazy" />
+                <span class="project-badge">Jun 2025 – Nov 2025</span>
+              </div>
+              <div class="project-body">
+                <span class="project-org">Promahadesa • Universitas Jember</span>
+                <h3 class="project-title">Pengembangan Desain Permakultur</h3>
+                <p class="project-excerpt">
+                  Berkolaborasi dengan 2 tim dalam perencanaan dan pembangunan lahan percontohan permakultur seluas 10 m²
+                  serta penerapan praktik agroekosistem ramah lingkungan.
+                </p>
+                <div class="project-tags">
+                  <span>Permakultur 10 m²</span>
+                  <span>Kolaborasi 2 Tim</span>
+                  <span>Lulus LP2M</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-card open-project-btn" data-project="permakultur">
+                  Lihat Detail &amp; Foto
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 4: Hidroponik NFT GenBI -->
+            <article class="project-card searchable-item reveal-up" data-category="proyek" data-group="urban" data-keywords="hidroponik nft genbi bank indonesia pemateri instalasi budidaya">
+              <div class="project-thumb">
+                <img src="project/DSC08696.JPG" alt="Perakitan sistem hidroponik NFT dan edukasi bersama GenBI Bank Indonesia" loading="lazy" />
+                <span class="project-badge">Okt 2024</span>
+              </div>
+              <div class="project-body">
+                <span class="project-org">GenBI • Bank Indonesia</span>
+                <h3 class="project-title">Perancang Sistem Hidroponik NFT &amp; Pemateri</h3>
+                <p class="project-excerpt">
+                  Merancang instalasi hidroponik Nutrient Film Technique (NFT), tata letak sarana budi daya,
+                  serta menjadi pemateri edukasi budi daya hidroponik dan pertanian berkelanjutan.
+                </p>
+                <div class="project-tags">
+                  <span>Hidroponik NFT</span>
+                  <span>Pemateri Edukasi</span>
+                  <span>GenBI Farming</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-card open-project-btn" data-project="hidroponik">
+                  Lihat Detail &amp; Foto
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PENGALAMAN & PENDIDIKAN -->
+      <section class="section experience-section" id="pengalaman">
+        <div class="container">
+          <div class="section-header-split reveal-up">
+            <div>
+              <span class="section-eyebrow">Pengalaman &amp; Akademik</span>
+              <h2 class="section-title">Pengalaman Kerja</h2>
+            </div>
+            <div class="edu-pill-card">
+              <div class="edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <div>
+                <strong>S1 Agroteknologi — Universitas Jember</strong>
+                <span>Agu 2022 – Agu 2026 • IPK 3,84 / 4,00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-list">
+            <!-- Exp 1: Asisten Peneliti -->
+            <article class="timeline-card searchable-item reveal-up" data-category="pengalaman" data-keywords="asisten peneliti laboratorium abc universitas jember percobaan lapangan agroekosistem artropoda">
+              <div class="timeline-media">
+                <img src="experience/photo_6073442141960082735_w%20(1).jpg" alt="Pengamatan lapangan tanaman cabai oleh Asisten Peneliti" loading="lazy" />
+                <img src="experience/WhatsApp%20Image%202026-11-30%20at%2009.12.51.jpeg" alt="Kolaborasi demplot penelitian lapangan di Lumajang" class="timeline-media-secondary" loading="lazy" />
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <span class="timeline-period">Sep 2024 – Nov 2026</span>
+                  <span class="timeline-badge">Penelitian</span>
+                </div>
+                <h3>Asisten Peneliti — Laboratorium ABC, Universitas Jember</h3>
+                <ul class="timeline-points">
+                  <li>Membantu pelaksanaan penelitian pertanian meliputi persiapan percobaan, pengamatan lapangan, dan pekerjaan laboratorium.</li>
+                  <li>Mendukung pengumpulan data penelitian, identifikasi sampel, dokumentasi, dan pengelolaan data guna menjaga keakuratan hasil riset.</li>
+                  <li>Berpartisipasi aktif dalam percobaan pengelolaan agroekosistem, budi daya tanaman, dan ekologi artropoda.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Exp 2: Asisten Praktikum Laboratorium -->
+            <article class="timeline-card searchable-item reveal-up" data-category="pengalaman" data-keywords="asisten praktikum laboratorium universitas jember 130 mahasiswa bioekologi hama penyakit sistem pertanian berkelanjutan budi daya tanaman">
+              <div class="timeline-media">
+                <img src="experience/photo_6073442141960082728_y.jpg" alt="Membimbing mahasiswa di kelas praktikum Universitas Jember" loading="lazy" />
+                <img src="experience/photo_6073442141960082727_y.jpg" alt="Pendampingan pengamatan mikroskop praktikum laboratorium" class="timeline-media-secondary" loading="lazy" />
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <span class="timeline-period">Agu 2024 – Jul 2026</span>
+                  <span class="timeline-badge">130+ Mahasiswa</span>
+                </div>
+                <h3>Asisten Praktikum Laboratorium — Universitas Jember</h3>
+                <ul class="timeline-points">
+                  <li>Membimbing dan mendampingi lebih dari <strong>130 mahasiswa</strong> dalam pembelajaran teori, praktikum laboratorium, dan kegiatan lapangan.</li>
+                  <li>Mengajar 3 mata kuliah pertanian: <em>Bioekologi Hama dan Penyakit Tumbuhan (OPT)</em>, <em>Sistem Pertanian Berkelanjutan</em>, serta <em>Budi Daya Tanaman Pertanian</em>.</li>
+                  <li>Mengatur dan mendampingi kunjungan lapangan ke lahan petani organik untuk memberikan wawasan langsung pengelolaan pertanian berkelanjutan.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Exp 3: Magang CV. Dana Indo Agri -->
+            <article class="timeline-card searchable-item reveal-up" data-category="pengalaman" data-keywords="magang pertanian cv dana indo agri jagung zea mays 6 bedengan 3 perlakuan pemupukan">
+              <div class="timeline-media">
+                <img src="experience/WhatsApp%20Image%202026-11-27%20at%2010.55.32.jpeg" alt="Aplikasi perlakuan pemupukan pada lahan percontohan jagung di CV. Dana Indo Agri" loading="lazy" />
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <span class="timeline-period">Jan 2025 – Mar 2025</span>
+                  <span class="timeline-badge">Magang Industri</span>
+                </div>
+                <h3>Magang di Bidang Pertanian — CV. Dana Indo Agri</h3>
+                <ul class="timeline-points">
+                  <li>Berpartisipasi dalam pembangunan dan pengelolaan lahan percontohan jagung (<em>Zea mays</em> L.) yang terdiri atas <strong>6 bedengan tanam</strong>.</li>
+                  <li>Melaksanakan penerapan dan evaluasi <strong>3 perlakuan pemupukan</strong> berbeda untuk menilai pengaruhnya terhadap pertumbuhan dan perkembangan tanaman jagung.</li>
+                  <li>Memantau pertumbuhan tanaman serta mendokumentasikan hasil pengamatan lapangan untuk evaluasi kinerja setiap perlakuan.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: KETERAMPILAN & PERANGKAT LUNAK -->
+      <section class="section skills-section sage-band" id="keahlian">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <span class="section-eyebrow">Kompetensi Inti</span>
+            <h2 class="section-title">Keahlian Lapangan, Laboratorium &amp; Analisis Data</h2>
+            <p class="section-subtitle">
+              Kombinasi ketelitian eksperimen agronomi, penguasaan perangkat lunak statistik, dan komunikasi edukatif di lapangan.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Hard Skills -->
+            <div class="skill-panel searchable-item reveal-up" data-category="keahlian" data-keywords="hard skills pengamatan pengambilan sampel pertumbuhan tanaman pemupukan budidaya percobaan lapangan identifikasi artropoda serangga dokumentasi">
+              <div class="skill-panel-head">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Hard Skills Agronomi &amp; Lab</h3>
+                  <p>Operasional lapangan &amp; identifikasi sampel</p>
+                </div>
+              </div>
+              <div class="skill-chips">
+                <span>Pengamatan &amp; Pengambilan Sampel Lapangan</span>
+                <span>Pemantauan Pertumbuhan Tanaman</span>
+                <span>Perlakuan Pemupukan</span>
+                <span>Budi Daya Tanaman</span>
+                <span>Percobaan Lapangan</span>
+                <span>Identifikasi Artropoda / Serangga</span>
+                <span>Persiapan Percobaan</span>
+                <span>Identifikasi Sampel</span>
+                <span>Dokumentasi Riset</span>
+              </div>
+            </div>
+
+            <!-- Software Skills -->
+            <div class="skill-panel searchable-item reveal-up delay-1" data-category="keahlian" data-keywords="software perangkat lunak microsoft excel ibm spss statistics originpro analisis statistik visualisasi data">
+              <div class="skill-panel-head">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="20" x2="18" y2="10" />
+                    <line x1="12" y1="20" x2="12" y2="4" />
+                    <line x1="6" y1="20" x2="6" y2="14" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Perangkat Lunak &amp; Analisis Data</h3>
+                  <p>Pengolahan statistik &amp; visualisasi hasil uji</p>
+                </div>
+              </div>
+              <div class="software-bars">
+                <div class="bar-item">
+                  <div class="bar-label"><span>Microsoft Excel (Pengolahan &amp; Tabulasi Data)</span><span>Mahir</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--w: 94%"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>IBM SPSS Statistics (Uji ANOVA &amp; Statistik)</span><span>Mahir</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--w: 90%"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>OriginPro (Grafik Ilmiah &amp; Visualisasi Data)</span><span>Mahir</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--w: 88%"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-panel searchable-item reveal-up delay-2" data-category="keahlian" data-keywords="soft skills komunikasi presentasi teknis edukasi lapangan pendampingan praktikum koordinasi kolaborasi tim pemecahan masalah">
+              <div class="skill-panel-head">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Soft Skills &amp; Kepemimpinan</h3>
+                  <p>Edukasi petani, mahasiswa &amp; kolaborasi tim</p>
+                </div>
+              </div>
+              <div class="skill-chips">
+                <span>Komunikasi &amp; Presentasi Teknis</span>
+                <span>Edukasi Lapangan</span>
+                <span>Pendampingan Praktikum</span>
+                <span>Koordinasi &amp; Kolaborasi Tim</span>
+                <span>Pemecahan Masalah</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: GALERI DOKUMENTASI -->
+      <section class="section gallery-section" id="galeri">
+        <div class="container">
+          <div class="section-header-split reveal-up">
+            <div>
+              <span class="section-eyebrow">Dokumentasi Visual</span>
+              <h2 class="section-title">Galeri Riset, Laboratorium &amp; Lapangan</h2>
+            </div>
+            <div class="gallery-filters" role="group" aria-label="Filter galeri foto">
+              <button type="button" class="g-filter active" data-gfilter="all">Semua</button>
+              <button type="button" class="g-filter" data-gfilter="riset">Riset &amp; Mikroskop</button>
+              <button type="button" class="g-filter" data-gfilter="proyek">Proyek Komunitas</button>
+              <button type="button" class="g-filter" data-gfilter="praktikum">Praktikum &amp; Magang</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid">
+            <!-- Gallery items populated cleanly in HTML for instant SEO & static reliability -->
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Pengamatan &amp; identifikasi spesimen artropoda di bawah mikroskop stereo">
+              <img src="research/photo_6073442141960082730_y.jpg" alt="Identifikasi mikroskopis artropoda di laboratorium" loading="lazy" />
+              <figcaption><span>Riset Lab</span>Identifikasi Mikroskopis Artropoda</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Dokumentasi makro spesimen serangga bersayap (Hymenoptera/Formicidae) hasil koleksi lapangan">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(4).jpeg" alt="Foto makro serangga hasil pengamatan mikroskop" loading="lazy" />
+              <figcaption><span>Mikroskop</span>Spesimen Artropoda (Makro)</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Dokumentasi makro tawon parasitoid (Hymenoptera) sebagai musuh alami hama">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(5).jpeg" alt="Foto makro parasitoid" loading="lazy" />
+              <figcaption><span>Mikroskop</span>Parasitoid Pengendali Hayati</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Dokumentasi makro Collembola (detritivor tanah) dalam pengamatan ekologi agroekosistem">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(3).jpeg" alt="Foto makro detritivor tanah Collembola" loading="lazy" />
+              <figcaption><span>Mikroskop</span>Detritivor Agroekosistem</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Penyortiran beragam komunitas artropoda pada cawan petri di laboratorium">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09%20(1).jpeg" alt="Koleksi sampel artropoda dalam cawan petri" loading="lazy" />
+              <figcaption><span>Riset Lab</span>Pengocoran Asam Humat</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Perangkap kuning &amp; merah (sticky trap / pan trap) pada lahan percobaan cabai &amp; refugia">
+              <img src="research/WhatsApp%20Image%202026-11-30%20at%2008.07.31%20(1).jpeg" alt="Perangkap pengamatan artropoda di lahan cabai" loading="lazy" />
+              <figcaption><span>Riset Lapangan</span>Perangkap Artropoda Lahan Cabai</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Proses penyemaian benih tanaman percobaan secara teliti di tray semai">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.08%20(1).jpeg" alt="Penyemaian benih pada tray semai" loading="lazy" />
+              <figcaption><span>Persiapan Riset</span>Penyemaian Benih Percobaan</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="riset" data-caption="Aplikasi perlakuan lapangan pada bedengan bermulsa plastik perak-hitam">
+              <img src="research/WhatsApp%20Image%202026-12-01%20at%2011.57.09.jpeg" alt="Aplikasi perlakuan di lahan percobaan" loading="lazy" />
+              <figcaption><span>Riset Lapangan</span>Perlakuan Bedengan Uji</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="proyek" data-caption="Kebun Mini Atap Gedung Bank Indonesia (~304,8 m²) dengan sayuran produktif &amp; irigasi tetes">
+              <img src="project/WhatsApp%20Image%202026-11-28%20at%2010.09.37%20(2).jpeg" alt="Kebun atap gedung Bank Indonesia" loading="lazy" />
+              <figcaption><span>Nanduro • BI</span>Kebun Mini Atap Gedung 304,8 m²</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="proyek" data-caption="Instalasi sistem hidroponik NFT GenBI Farming 2024 bersama kelompok masyarakat">
+              <img src="project/DSC08715.JPG" alt="Dokumentasi tim GenBI Farming Hidroponik NFT" loading="lazy" />
+              <figcaption><span>GenBI • BI</span>Instalasi Hidroponik NFT</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="proyek" data-caption="Pembangunan zona tanam dan mulsa organik pada proyek desain permakultur Promahadesa">
+              <img src="project/WhatsApp%20Image%202026-12-01%20at%2011.49.06.jpeg" alt="Pembangunan bedengan permakultur Promahadesa" loading="lazy" />
+              <figcaption><span>Promahadesa</span>Desain Lahan Permakultur</figcaption>
+            </figure>
+
+            <figure class="gallery-card reveal-up" data-gcat="praktikum" data-caption="Pendampingan praktikum mahasiswa Agroteknologi dan penyuluhan demplot lapangan">
+              <img src="experience/photo_6073442141960082731_y.jpg" alt="Pendampingan mahasiswa praktikum di laboratorium" loading="lazy" />
+              <figcaption><span>Asisten Praktikum</span>Bimbingan Praktikum UNEJ</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: SERTIFIKAT & HAK CIPTA -->
+      <section class="section certificates-section sage-band" id="sertifikat">
+        <div class="container">
+          <div class="section-header-center reveal-up">
+            <span class="section-eyebrow">Legalitas &amp; Rekognisi</span>
+            <h2 class="section-title">Sertifikat, SK Akademik &amp; Hak Cipta</h2>
+            <p class="section-subtitle">
+              Bukti resmi kompetensi akademik, pengalaman industri, pengabdian masyarakat, serta karya terdaftar di Kemenkumham RI.
+            </p>
+          </div>
+
+          <div class="cert-grid">
+            <!-- Cert 1: Hak Cipta -->
+            <article class="cert-card searchable-item reveal-up" data-category="sertifikat" data-keywords="hak cipta hki modul desain permakultur agroedukasi ec00202507324 kemenkumham">
+              <div class="cert-preview">
+                <img src="sertifikat/hak-cipta-permakultur.png" alt="Surat Pencatatan Ciptaan Modul Desain Permakultur AgroEdukasi" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Hak Kekayaan Intelektual • 2025</span>
+                <h3>Hak Cipta: Modul Desain Permakultur AgroEdukasi</h3>
+                <p>Pemegang Hak Cipta bersama (No. Pencatatan 000846687) yang disahkan oleh Direktorat Jenderal Kekayaan Intelektual.</p>
+                <div class="cert-actions">
+                  <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/hak-cipta-permakultur.png" data-title="Hak Cipta: Modul Desain Permakultur AgroEdukasi">
+                    Perbesar Sertifikat
+                  </button>
+                  <a href="sertifikat/sertifikat_HAK%20CIPTA_MODUL%20AGROEDUKASI%20PERMAKULTUR-EC00202507324.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                    PDF
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cert 2: Magang CV Dana Indo Agri -->
+            <article class="cert-card searchable-item reveal-up delay-1" data-category="sertifikat" data-keywords="sertifikat magang cv dana indo agri 45 hari 2025">
+              <div class="cert-preview">
+                <img src="sertifikat/SERTIFIKAT%20MAGANG%20Mohammad%20Ainul%20Yaqin.png" alt="Sertifikat Magang CV. Dana Indo Agri" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Magang Industri • Jan – Feb 2025</span>
+                <h3>Sertifikat Magang — CV. Dana Indo Agri</h3>
+                <p>Menyelesaikan program magang 45 hari pada budi daya dan evaluasi perlakuan pemupukan lahan percontohan jagung.</p>
+                <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/SERTIFIKAT%20MAGANG%20Mohammad%20Ainul%20Yaqin.png" data-title="Sertifikat Magang — CV. Dana Indo Agri">
+                  Perbesar Sertifikat
+                </button>
+              </div>
+            </article>
+
+            <!-- Cert 3: Asisten Lab Bioekologi OPT -->
+            <article class="cert-card searchable-item reveal-up delay-2" data-category="sertifikat" data-keywords="sertifikat asisten laboratorium bioekologi opt pne1310 universitas jember">
+              <div class="cert-preview">
+                <img src="sertifikat/Sertifikat%20asisten.png" alt="Sertifikat Asisten Laboratorium Bioekologi OPT Universitas Jember" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Akademik • 0881/UN25.1.3/KM.10/2025</span>
+                <h3>Asisten Laboratorium Bioekologi OPT (PNE1310)</h3>
+                <p>Sertifikat resmi Fakultas Pertanian Universitas Jember atas tugas asistensi pada Semester Gasal 2024/2025.</p>
+                <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/Sertifikat%20asisten.png" data-title="Sertifikat Asisten Laboratorium Bioekologi OPT (PNE1310)">
+                  Perbesar Sertifikat
+                </button>
+              </div>
+            </article>
+
+            <!-- Cert 4: SK Dekan Asisten Praktikum -->
+            <article class="cert-card searchable-item reveal-up" data-category="sertifikat" data-keywords="sk dekan asisten praktikum budidaya tanaman pertanian agroteknologi 2026">
+              <div class="cert-preview">
+                <img src="sertifikat/sk-asisten-praktikum.png" alt="SK Dekan Fakultas Pertanian UNEJ Pengangkatan Asisten Praktikum" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Keputusan Dekan • Feb 2026</span>
+                <h3>SK Asisten Praktikum Budidaya Tanaman Pertanian</h3>
+                <p>Pengangkatan resmi Asisten Praktikum Semester Genap 2025/2026 Prodi S1 Agroteknologi (Kelas B, 12 pertemuan).</p>
+                <div class="cert-actions">
+                  <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/sk-asisten-praktikum.png" data-title="SK Asisten Praktikum Budidaya Tanaman Pertanian">
+                    Perbesar Sertifikat
+                  </button>
+                  <a href="sertifikat/1352_SK%20Dekan%20Fakultas%20Pertanian%20Universitas%20Jember%20tentang%20Pengangkatan%20Asisten%20Praktikum%2025262_PS%20S1%20Agroteknologi%20(1).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                    PDF
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cert 5: Promahadesa 2025 -->
+            <article class="cert-card searchable-item reveal-up delay-1" data-category="sertifikat" data-keywords="promahadesa lp2m universitas jember hibah desa 2025 lulus">
+              <div class="cert-preview">
+                <img src="sertifikat/promahadesa-2025.png" alt="Sertifikat Peserta Hibah Promahadesa 2025 LP2M Universitas Jember" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Pengabdian • 10801/UN25.3.2/PM/2025</span>
+                <h3>Peserta Hibah Program Mahasiswa Berdesa 2025</h3>
+                <p>Dinyatakan LULUS oleh LP2M Universitas Jember dalam pelaksanaan program hibah desa (Mei – Nov 2025).</p>
+                <div class="cert-actions">
+                  <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/promahadesa-2025.png" data-title="Peserta Hibah Program Mahasiswa Berdesa 2025">
+                    Perbesar Sertifikat
+                  </button>
+                  <a href="sertifikat/Sertifikat%20Peserta%20Promahadesa%202025%20a.n.%20Mohammad%20Ainul%20Yaqin%20(1).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                    PDF
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cert 6: Webinar / Pelatihan -->
+            <article class="cert-card searchable-item reveal-up delay-2" data-category="sertifikat" data-keywords="sertifikat webinar nasional igi epson indonesia dokumen pelatihan">
+              <div class="cert-preview">
+                <img src="sertifikat/sertifikat-webinar-igi-epson.png" alt="Sertifikat Webinar Nasional IGI dan PT. Epson Indonesia" loading="lazy" />
+              </div>
+              <div class="cert-body">
+                <span class="cert-type">Partisipasi • Nov 2021</span>
+                <h3>Sertifikat Webinar Nasional IGI &times; PT. Epson</h3>
+                <p>Partisipasi aktif dalam kegiatan edukasi nasional kerja sama Ikatan Guru Indonesia dan PT. Epson Indonesia.</p>
+                <div class="cert-actions">
+                  <button type="button" class="btn btn-primary btn-sm open-cert-img" data-src="sertifikat/sertifikat-webinar-igi-epson.png" data-title="Sertifikat Webinar Nasional IGI &times; PT. Epson">
+                    Perbesar Sertifikat
+                  </button>
+                  <a href="sertifikat/Sertifikat%20Pelatihan%20drone.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                    PDF
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: KONTAK & FOOTER CTA -->
+      <section class="section contact-section" id="kontak">
+        <div class="container">
+          <div class="contact-card reveal-up">
+            <div class="contact-info">
+              <span class="section-eyebrow">Mari Berkolaborasi</span>
+              <h2 class="section-title">Terbuka untuk Posisi Agronomist, Research Assistant &amp; Sustainable Agriculture</h2>
+              <p>
+                Siap berkontribusi dalam tim riset pertanian, pengelolaan budi daya tanaman, pengendalian hama terpadu (PHT),
+                maupun pengembangan agribisnis berkelanjutan.
+              </p>
+
+              <div class="contact-list">
+                <a href="mailto:mohammadainul2003@gmail.com" class="contact-item">
+                  <span class="c-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <div>
+                    <small>Email</small>
+                    <strong>mohammadainul2003@gmail.com</strong>
+                  </div>
+                </a>
+
+                <a href="https://wa.me/6285939403048" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <span class="c-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <div>
+                    <small>Telepon / WhatsApp</small>
+                    <strong>(+62) 859-3940-3048</strong>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/mhmdainul" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <span class="c-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  </span>
+                  <div>
+                    <small>LinkedIn</small>
+                    <strong>linkedin.com/in/mhmdainul</strong>
+                  </div>
+                </a>
+
+                <div class="contact-item">
+                  <span class="c-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <div>
+                    <small>Domisili</small>
+                    <strong>Jember, Jawa Timur, Indonesia</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Message Launcher -->
+            <form class="quick-message-form" id="quickWaForm">
+              <h3>Kirim Pesan Cepat</h3>
+              <p>Pesan akan diarahkan langsung ke WhatsApp atau aplikasi email Anda.</p>
+              <div class="form-group">
+                <label for="senderName">Nama / Instansi</label>
+                <input type="text" id="senderName" placeholder="Contoh: HRD PT Agritech Nusantara" required />
+              </div>
+              <div class="form-group">
+                <label for="senderMessage">Pesan</label>
+                <textarea id="senderMessage" rows="3" placeholder="Halo Ainul, kami tertarik mengundang Anda untuk sesi wawancara..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kirim via WhatsApp</button>
+                <button type="button" class="btn btn-ghost" id="copyEmailBtn">Salin Email</button>
+              </div>
+              <span class="copy-toast" id="copyToast" aria-live="polite"></span>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>&copy; <span id="yearNow">2026</span> <strong>Mohammad Ainul Yaqin</strong> — Portofolio Agroteknologi.</p>
+          <p class="footer-note">Dioptimalkan untuk rekrutmen &amp; GitHub Pages.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- MODAL: PROJECT DETAIL & MULTI-PHOTO CAROUSEL -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Tutup modal">&times;</button>
+      <div class="modal-project-grid">
+        <div class="modal-gallery">
+          <img src="" alt="" id="pmMainImg" />
+          <div class="modal-thumbs" id="pmThumbs"></div>
+        </div>
+        <div class="modal-details">
+          <span class="section-eyebrow" id="pmOrg"></span>
+          <h3 id="pmTitle"></h3>
+          <span class="pm-period" id="pmPeriod"></span>
+          <p id="pmDesc"></p>
+          <ul class="pm-highlights" id="pmHighlights"></ul>
+          <div class="project-tags" id="pmTags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: IMAGE LIGHTBOX -->
+  <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-labelledby="lbCaption">
+    <div class="modal-dialog modal-lightbox">
+      <button type="button" class="modal-close" id="closeLightbox" aria-label="Tutup pratinjau">&times;</button>
+      <img src="" alt="" id="lbImg" />
+      <p id="lbCaption"></p>
+    </div>
+  </div>
+
+  <!-- MODAL: RINGKASAN CV CETAK / PDF -->
+  <div class="modal-backdrop" id="cvModal" hidden role="dialog" aria-modal="true" aria-labelledby="cvModalHeading">
+    <div class="modal-dialog modal-cv">
+      <div class="cv-modal-toolbar no-print">
+        <span id="cvModalHeading">Pratinjau CV — Mohammad Ainul Yaqin</span>
+        <div class="cv-toolbar-btns">
+          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn">Cetak / Simpan PDF</button>
+          <button type="button" class="modal-close-inline" id="closeCvModal" aria-label="Tutup CV">&times;</button>
+        </div>
+      </div>
+
+      <div class="cv-paper" id="cvPrintable">
+        <div class="cv-head">
+          <h1>MOHAMMAD AINUL YAQIN</h1>
+          <p>Jember, Jawa Timur &bull; (+62) 85939403048 &bull; mohammadainul2003@gmail.com &bull; linkedin.com/in/mhmdainul</p>
+        </div>
+
+        <div class="cv-block">
+          <h4>Ringkasan Profesional</h4>
+          <p>
+            Sarjana Pertanian Universitas Jember dengan peminatan Agroteknologi dan IPK 3,84/4,00. Memiliki pengalaman
+            dalam penelitian pertanian, pengamatan lapangan, identifikasi artropoda, serta pengelolaan dan analisis data.
+            Berpengalaman sebagai asisten peneliti, asisten praktikum, dan peserta magang di bidang pertanian. Memiliki
+            minat pada pengelolaan tanaman, pengendalian hama terpadu, dan penerapan praktik pertanian berkelanjutan.
+          </p>
+        </div>
+
+        <div class="cv-block">
+          <h4>Pendidikan</h4>
+          <div class="cv-row">
+            <strong>Universitas Jember, Jawa Timur</strong>
+            <span>Agu 2022 – Agu 2026</span>
+          </div>
+          <p>Sarjana Pertanian, Agroteknologi (IPK: 3,84/4,00)</p>
+        </div>
+
+        <div class="cv-block">
+          <h4>Pengalaman</h4>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Asisten Peneliti | Laboratorium ABC | Universitas Jember</strong><span>Sep 2024 – Nov 2026</span></div>
+            <ul>
+              <li>Membantu persiapan percobaan, pengamatan lapangan, dan pekerjaan laboratorium penelitian pertanian.</li>
+              <li>Mendukung pengumpulan data, identifikasi sampel, dokumentasi, dan pengelolaan data untuk keakuratan hasil riset.</li>
+              <li>Berpartisipasi dalam percobaan pengelolaan agroekosistem, budi daya tanaman, dan ekologi artropoda.</li>
+            </ul>
+          </div>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Asisten Praktikum Laboratorium | Universitas Jember</strong><span>Agu 2024 – Jul 2026</span></div>
+            <ul>
+              <li>Membimbing dan mendampingi lebih dari 130 mahasiswa dalam pembelajaran teori, praktikum lab, dan kegiatan lapangan.</li>
+              <li>Mengajar 3 mata kuliah: Bioekologi Hama dan Penyakit Tumbuhan, Sistem Pertanian Berkelanjutan, dan Budi Daya Tanaman Pertanian.</li>
+              <li>Mengatur kunjungan lapangan ke lahan petani organik serta memberikan wawasan praktik pertanian berkelanjutan.</li>
+            </ul>
+          </div>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Magang di Bidang Pertanian | CV. Dana Indo Agri</strong><span>Jan 2025 – Mar 2025</span></div>
+            <ul>
+              <li>Membangun dan mengelola lahan percontohan jagung (<em>Zea mays</em> L.) sebanyak 6 bedengan tanam.</li>
+              <li>Menerapkan dan mengevaluasi 3 perlakuan pemupukan berbeda serta memantau dan mendokumentasikan pertumbuhan tanaman.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-block">
+          <h4>Proyek Lapangan &amp; Penelitian</h4>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Penelitian Tanaman Refugia pada Budidaya Cabai | Universitas Jember</strong><span>Okt 2025 – Feb 2026</span></div>
+            <p>Mengamati komunitas artropoda (herbivor, detritivor, predator, dan parasitoid) melalui pengamatan lapangan, identifikasi, perancangan percobaan, dan analisis data.</p>
+          </div>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Tim Pengembangan Kebun Mini Atap Gedung | Nanduro | Bank Indonesia</strong><span>Jul 2025 – Des 2025</span></div>
+            <p>Perencanaan tata letak, penataan area tanam, dan pengembangan kebun atap (~304,8 m²) sebagai inisiatif penghijauan perkotaan.</p>
+          </div>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Tim Pengembangan Permakultur | Promahadesa | Universitas Jember</strong><span>Jun 2025 – Nov 2025</span></div>
+            <p>Berkolaborasi dengan 2 tim merancang dan mengembangkan lahan percontohan permakultur seluas 10 m².</p>
+          </div>
+          <div class="cv-entry">
+            <div class="cv-row"><strong>Perancang Sistem Hidroponik &amp; Pemateri | GenBI | Bank Indonesia</strong><span>Okt 2024</span></div>
+            <p>Merancang sistem hidroponik Nutrient Film Technique (NFT) serta menyampaikan edukasi budi daya hidroponik berkelanjutan.</p>
+          </div>
+        </div>
+
+        <div class="cv-block">
+          <h4>Keterampilan</h4>
+          <p><strong>Hard Skills:</strong> Pengamatan &amp; pengambilan sampel lapangan, pemantauan pertumbuhan tanaman, perlakuan pemupukan, budi daya tanaman, percobaan lapangan, identifikasi artropoda/serangga, persiapan percobaan, identifikasi sampel, dokumentasi.</p>
+          <p><strong>Perangkat Lunak:</strong> Microsoft Excel, IBM SPSS Statistics, OriginPro, analisis statistik dan visualisasi data.</p>
+          <p><strong>Soft Skills:</strong> Komunikasi &amp; presentasi teknis, edukasi lapangan, pendampingan praktikum, koordinasi &amp; kolaborasi tim, pemecahan masalah.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
